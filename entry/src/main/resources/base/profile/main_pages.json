@@ -1,0 +1,23 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/CoffeeSearchPage",
+    "pages/ShoppingCartPage",
+    "pages/MenuPage",
+    "pages/ProductDetailPage",
+    "pages/ShoppingCartSuccessPage",
+    "pages/OrderSettlementPage",
+    "pages/MyOrdersPage",
+    "pages/MinePage",
+    "pages/ProfilePage",
+    "pages/FavoritePage",
+    "pages/LoginPage",
+    "pages/AddressManagePage",
+    "pages/SecurityCenterPage"
+
+
+
+
+
+  ]
+}
